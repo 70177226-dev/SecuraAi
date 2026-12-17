@@ -1,0 +1,42 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #330d09;
+    color: #1a1412;
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  .font-editorial {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+}
+
+.editorial-card {
+  background-color: #ffffff;
+  border: 1px solid #1a1412;
+}
+
+.editorial-subcard {
+  background-color: #f7f5f2;
+  border: 1px solid #dcd6d0;
+}
+
+.editorial-label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.leaflet-container {
+  background: #f7f5f2;
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+}
