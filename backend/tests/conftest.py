@@ -19,6 +19,12 @@ os.environ["ADMIN_PASSWORD"] = "TestAdminPass123!"
 os.environ["JWT_SECRET"] = "test-jwt-secret-key-for-automated-pytest-only-32chars"
 os.environ["INGEST_API_KEY"] = "test-ingest-api-key-12345"
 os.environ["SIM_AUTOSTART"] = "false"
+os.environ["OPENAI_API_KEY"] = ""
+os.environ["TELEGRAM_BOT_TOKEN"] = ""
+os.environ["TELEGRAM_CHAT_ID"] = ""
+os.environ["ULTRAMSG_INSTANCE_ID"] = ""
+os.environ["ULTRAMSG_TOKEN"] = ""
+os.environ["MY_WHATSAPP_TO"] = ""
 
 import app.db as db_module  # noqa: E402
 from app.alerts import reset_alert_cooldowns  # noqa: E402
